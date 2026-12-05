@@ -39,9 +39,9 @@ export default function HeroSection() {
           </p>
 
           {/* Buttons */}
-          <div className="flex flex-col gap-4 sm:flex-row sm:gap-6">
+          <div className="flex flex-col gap-2 sm:flex-row sm:gap-6">
 
-            <button className="mt-6 inline-block rounded-xl bg-[#793C96] px-6 py-3 text-lg font-semibold text-white transition-colors hover:bg-plum">
+            <button className="mt-2 lg:mt-6 inline-block rounded-xl bg-[#793C96] px-6 py-3 text-lg font-semibold text-white transition-colors hover:bg-plum">
               <span className="flex items-center justify-center gap-2">
                 Shop Now
                 <FontAwesomeIcon
@@ -51,7 +51,7 @@ export default function HeroSection() {
               </span>
             </button>
 
-            <button className="mt-6 inline-block rounded-xl border-2 border-purple bg-transparent px-6 py-3 text-lg font-semibold text-purple transition-colors hover:bg-plum hover:text-white">
+            <button className="mt-2 lg:mt-6 inline-block rounded-xl border-2 border-purple bg-transparent px-6 py-3 text-lg font-semibold text-purple transition-colors hover:bg-plum hover:text-white">
               Explore Collection
             </button>
 
