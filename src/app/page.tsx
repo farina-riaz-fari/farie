@@ -1,4 +1,5 @@
 import HeroSection from "@/components/home/HeroSection";
+import ShopByCategory from "@/components/home/ShopByCategory";
 import AnnouncementBar from "@/components/layout/AnnouncementBar";
 import Navbar from "@/components/layout/Navbar";
 
@@ -8,6 +9,7 @@ export default function Home() {
       <AnnouncementBar />
       <Navbar />
        <HeroSection />
+       <ShopByCategory />
     </div>
   );
 }
